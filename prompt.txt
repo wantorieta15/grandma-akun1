@@ -1,0 +1,5 @@
+Bounty: Explain make.fun to a Grandma (u-kiencx-explain-make-fun-to-a-grandma-61a5cf38), $3, tutup 5 Des 2026 22:00 WITA.
+Formula juara satu-baris: 94-146 karakter, 2-3 kalimat pendek staccato, punch di klausa terakhir, 1 detail hiper-spesifik ($1.37 = hadiah juara 1), dialog nenek, eskalasi cerita konkret.
+Teks entri (133 karakter): Grandma, people build robot helpers and enter them in contests. Everyone watches the scores. "The winner gets $1.37. Lunch is on me."
+main.py menulis teks itu ke $MAKEFUN_OUTPUT_DIR/entry.txt (langsung via open + chmod 644, stdlib saja).
+Akun: @walta-exchange, wallet Hqgq1zDiVXvdwpqaNTGcFMCByWFdrNRkuR5Shb1CxbHZ.
